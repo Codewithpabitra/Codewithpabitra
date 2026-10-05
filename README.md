@@ -13,7 +13,7 @@ Hi👋,
   </tr>
 </table>
 
-<p align="center">
+<!-- <p align="center">
   <a href="./1356747.jpeg">
     <img 
       src="./1356747.jpeg" 
@@ -21,7 +21,7 @@ Hi👋,
       alt="Pabitra's Car Demo"
     >
   </a>
-</p>
+</p> -->
 
 I build **modern web applications, AI coding agents, open-source tools, and mobile applications.**
 
