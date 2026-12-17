@@ -25,7 +25,7 @@ Hi👋,
 
 I build **modern web applications, AI coding agents, open-source tools, and mobile applications.**
 
-▸ Building **[Octopus](https://www.npmjs.com/package/octopus-agent)** · v1.4.0 launched · 2k downloads on npm<br/>
+▸ Building **[Octopus](https://www.npmjs.com/package/octopus-agent)** · v1.4.0 launched · 2.5k+ downloads on npm<br/>
 ▸ Contributing to **[c2siorg/Dataloom](https://github.com/c2siorg/dataloom)** · a **[Google Summer of Code(GSoC)](https://summerofcode.withgoogle.com/)** project<br/>
 ▸ **GSSoC’26** **[GSSoC](https://gssoc.girlscript.org/)** · Contributing to projects on open source / AI agents track<br/>
 ▸ **SSoC’26** **[SSoC](https://github.com/kde)** · Contributing to on open source projects<br/>
