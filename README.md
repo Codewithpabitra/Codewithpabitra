@@ -26,14 +26,14 @@ Hi👋,
 I build **modern web applications, AI coding agents, open-source tools, and mobile applications.**
 
 ▸ Building **[Octopus](https://www.npmjs.com/package/octopus-agent)** · v1.4.0 launched · 2k downloads on npm<br/>
-▸ Contributing to **[c2siorg/Dataloom](https://github.com/c2siorg/dataloom)** · a Google Summer of Code project(GSoC)<br/>
+▸ Contributing to **[c2siorg/Dataloom](https://github.com/c2siorg/dataloom)** · a **[Google Summer of Code(GSoC)](https://summerofcode.withgoogle.com/)** project<br/>
 ▸ **GSSoC’26** **[GSSoC](https://gssoc.girlscript.org/)** · Contributing to projects on open source / AI agents track<br/>
 ▸ **SSoC’26** **[SSoC](https://github.com/kde)** · Contributing to on open source projects<br/>
 ▸ **ECSOC** **[Elite Coders](https://github.com/Garudex-Labs/caracal)** · Submitted fusemeld which let developers know duplicate issues and make the process easy<br/>
 ▸ **Apertre 3.0** **[Apertre](https://apertre.resourcio.in/)** · Contributed to AstraguardAI / React Box Calender and few open source projects<br/>
 ▸ **[merged OSS PRs](https://github.com/search?q=author%3ACodewithpabitra+is%3Apr+is%3Amerged&type=pullrequests)** across open-source projects<br/>
 
-Currently building **Octopus**, **NexoraUI**, **AutoDoc.ai**.
+Currently building **Octopus**, **Devil.ai**, **Revyn-review**. See the pinned repos.
 <br/>
 <p>
   <strong>Tech Stack ⚙️</strong>
